@@ -1,0 +1,14 @@
+# VPN config files (contain embedded certs/keys)
+*.ovpn
+
+# VPN credentials file created by setup script
+auth.txt
+
+# Claude Code local settings/state
+.claude/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
